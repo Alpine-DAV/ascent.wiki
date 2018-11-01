@@ -2,9 +2,12 @@ Notes:
 
 
 How to build on LLNL Sierra with xlc:
-
-`python scripts/uberenv/uberenv.py  --install --spec="%xl@coral~shared+cuda~python ^cmake~openssl~ncurses"`
+```
+python scripts/uberenv/uberenv.py  --install --spec="%xl@coral~shared+cuda~python ^cmake~openssl~ncurses"
+```
 
 
 How to build on NERSC Cori with gcc:
-python scripts/uberenv/uberenv.py --install --spec="%gcc~shared~python ^cmake~openssl~ncurses" --spack-config-dir scripts/uberenv/spack_configs/cori/ 
+```
+python scripts/uberenv/uberenv.py --install --spec="%gcc~shared~python ^cmake~openssl~ncurses" --spack-config-dir scripts/uberenv/spack_configs/cori/
+```
