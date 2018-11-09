@@ -15,7 +15,7 @@ Traceback (most recent call last):
 ImportError: No module named _ctypes
 ```
 
-On Cori, python+share ends up with a python polluted by the system python:
+On Cori, python+shared ends up with a python polluted by the system python:
 ```
 import sys;from distutils.sysconfig import get_python_inc;sys.stdout.write(get_python_inc())
 /usr/include/python2.7
