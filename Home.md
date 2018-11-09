@@ -11,7 +11,7 @@ How to build on NERSC Cori with intel:
 python scripts/uberenv/uberenv.py --install --spec="%intel~python+mfem ^cmake~openssl~ncurses" --spack-config-dir scripts/uberenv/spack_configs/nersc/cori/
 ```
 
-Avoid building blas for numpy:
+How to build on NERSC Cori with gcc+ python:
 ```
-^py-numpy~blas~lapack
+python scripts/uberenv/uberenv.py --install --spec="%gcc ^py-numpy~blas~lapack ^cmake~openssl~ncurses" --spack-config-dir scripts/uberenv/spack_configs/nersc/cori/
 ```
