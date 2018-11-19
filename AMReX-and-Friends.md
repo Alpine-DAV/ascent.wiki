@@ -2,7 +2,7 @@
  
 General WrapX build instructions: https://ecp-warpx.github.io/installation.html
  
-Here are the repos I used:
+Repos:
  
 AMReX (Use this instead of what the instructions suggest)
 - repo https://github.com/Alpine-DAV/amrex.git
@@ -90,5 +90,3 @@ To actually use Ascent, here is the integration  code
  
 // end code
  
- 
--Cyrus
