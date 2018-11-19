@@ -1,6 +1,4 @@
-=======================
--- Using Ascent in WarpX --
-=======================
+## Using Ascent in WarpX
  
 General WrapX build instructions: https://ecp-warpx.github.io/installation.html
  
