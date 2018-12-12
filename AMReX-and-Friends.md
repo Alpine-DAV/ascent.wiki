@@ -35,7 +35,7 @@ https://ecp-warpx.github.io/running_cpp/examples.html
 To actually use Ascent, here is the integration  code
  
 ==== Add to  Source/WarpXIO.cpp  :: WarpX::WritePlotFile ()   after plot files are written ==
- 
+    conduit::Node bp_mesh;
     MultiLevelToBlueprint( finest_level+1,
                            amrex::GetVecOfConstPtrs(mf),
                            varnames,
