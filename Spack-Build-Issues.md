@@ -24,7 +24,7 @@ with clang on sierra, fortran compiler wrappers aren't working, causing CMake's 
      37      Could NOT find MPI_Fortran (missing: MPI_Fortran_LIBRARIES
 ```
 
-On Cori, python+shared ends up with a python polluted by the system python:
+On intel on cori, python+shared ends up with a python polluted by the system python:
 ```
 import sys;from distutils.sysconfig import get_python_inc;sys.stdout.write(get_python_inc())
 /usr/include/python2.7
