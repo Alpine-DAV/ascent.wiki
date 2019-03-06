@@ -30,4 +30,25 @@ import sys;from distutils.sysconfig import get_python_inc;sys.stdout.write(get_p
 /usr/include/python2.7
 ```
 
+2019/3/6
 
+cori using gcc 5.3.0, fortran compiler does not work:
+
+```
+     24      cray-mpich, which is required by cray-libsci/18.07.1, is not available for the GNU compiler.
+     25    -- Check for working Fortran compiler: /opt/cray/pe/craype/2.5.15/bin/ftn
+     26    -- Check for working Fortran compiler: /opt/cray/pe/craype/2.5.15/bin/ftn  -- broken
+  >> 27    CMake Error at /global/u1/c/cyrush/work/2019.03.ascent/ascent/uberenv_libs/spack/opt/spack/cray-cnl9-haswell/gcc-5.3.0/cmake-3.9.6-jgkufnm5ieooe3h22mbobtrr7r3byow5/share/cmake-3.9/Modu
+           les/CMakeTestFortranCompiler.cmake:44 (message):
+     28      The Fortran compiler "/opt/cray/pe/craype/2.5.15/bin/ftn" is not able to
+     29      compile a simple test program.
+     30    
+     31      It fails with the following output:
+     32    
+     33       Change Dir: /global/u1/c/cyrush/work/2019.03.ascent/ascent/uberenv_libs/spack/var/spack/stage/conduit-master-3khzp27fj7zo5nsnwof6wpyilcyvqklu/conduit/spack-build/CMakeFiles/CMakeTmp
+
+     ...
+
+     53    
+     54        cray-mpich, which is required by cray-libsci/18.07.1, is not available for the GNU compiler.
+```
