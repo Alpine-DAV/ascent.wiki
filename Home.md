@@ -23,5 +23,6 @@ How to build on Theta with gcc:
 
 ``` 
 module load cce (for some reason the cray modules behave poorly https://github.com/spack/spack/issues/3153)
+module load craype/2.5.15
 
 ```
