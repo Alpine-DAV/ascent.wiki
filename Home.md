@@ -19,3 +19,8 @@ How to build on NERSC Cori with gcc+ python:
 ```
 python scripts/uberenv/uberenv.py --install --pull --spec="%gcc ^py-numpy~blas~lapack ^cmake~openssl~ncurses" --spack-config-dir scripts/uberenv/spack_configs/nersc/cori/
 ```
+How to build on Theta with gcc:
+
+``` module load cce (for some reason the cray modules behave poorly https://github.com/spack/spack/issues/3153)
+
+```
