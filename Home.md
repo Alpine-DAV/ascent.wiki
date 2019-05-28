@@ -4,7 +4,7 @@ Public cori installs of ascent:
  /project/projectdirs/alpine/software/ascent/gnu/7.3.0/ascent-install/
 
 ```
-module switch PrgEnv-intel PrgEnv-gnc
+module switch PrgEnv-intel PrgEnv-gnu
 export CRAYPE_LINK_TYPE=dynamic
 ```
 
