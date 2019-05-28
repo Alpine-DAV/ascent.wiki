@@ -1,3 +1,13 @@
+2019-05
+Public cori installs of ascent:
+
+ /project/projectdirs/alpine/software/ascent/gnu/7.3.0/ascent-install/
+
+
+
+
+
+
 Notes:
 
 Check BLT
