@@ -9,8 +9,6 @@ export CRAYPE_LINK_TYPE=dynamic
 ```
 
 
-
-
 Notes:
 
 Check BLT
@@ -30,7 +28,7 @@ python scripts/uberenv/uberenv.py --install --pull --spec="%intel~python+mfem ^c
 
 How to build on NERSC Cori with gcc+ python:
 ```
-python scripts/uberenv/uberenv.py --install --pull --spec="%gcc ^py-numpy~blas~lapack ^cmake~openssl~ncurses" --spack-config-dir scripts/uberenv/spack_configs/nersc/cori/
+python uberenv/uberenv.py --install --spec="%gcc"  --spack-config-dir="uberenv/spack_configs/nersc/cori/"
 ```
 How to build on Theta with gcc:
 
