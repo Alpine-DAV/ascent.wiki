@@ -8,7 +8,7 @@ Public cori installs of ascent:
 module switch PrgEnv-intel PrgEnv-gnu
 export CRAYPE_LINK_TYPE=dynamic
 ```
-### SNL Sky Bridge:
+### SNL Sky Bridge
 
 To build tpls and install ascent. 
 
