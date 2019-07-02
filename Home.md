@@ -1,4 +1,5 @@
 2019-05
+### NERSC Cori
 Public cori installs of ascent:
 
  /project/projectdirs/alpine/software/ascent/gnu/7.3.0/ascent-install/
@@ -6,6 +7,17 @@ Public cori installs of ascent:
 ```
 module switch PrgEnv-intel PrgEnv-gnu
 export CRAYPE_LINK_TYPE=dynamic
+```
+### SNL Sky Bridge:
+
+To build tpls and install ascent. 
+
+`python scripts/uberenv/uberenv.py --install --spack-config-dir scripts/uberenv/spack_configs/snl/skybridge/`
+
+To run examples, you will need to load the proper MPI:
+
+```
+module load openmpi-gnu/2.0
 ```
 
 
