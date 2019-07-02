@@ -10,9 +10,10 @@ export CRAYPE_LINK_TYPE=dynamic
 ```
 ### SNL Sky Bridge
 
-To build tpls and install ascent. 
-
-`python scripts/uberenv/uberenv.py --install --spack-config-dir scripts/uberenv/spack_configs/snl/skybridge/`
+To build tpls and install ascent use:
+```
+python scripts/uberenv/uberenv.py --install --spack-config-dir scripts/uberenv/spack_configs/snl/skybridge/
+```
 
 To run examples, you will need to load the proper MPI:
 
