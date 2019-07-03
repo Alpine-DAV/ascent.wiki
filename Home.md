@@ -1,13 +1,15 @@
 ### Summit + cuda + shared
+```
 git clone --recursive https://github.com/Alpine-DAV/ascent.git
-
 cd ascent
-
 python scripts/uberenv/uberenv.py --install --spack-config-dir=scripts/uberenv/spack_configs/olcf/summit/
+```
 
 Note when running I recommend loading: 
+```
 ml cuda/9.2.148
 ml gcc/5.4.0
+```
 
 2019-05
 ### NERSC Cori
