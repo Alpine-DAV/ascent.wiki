@@ -90,4 +90,24 @@ To actually use Ascent, here is the integration  code
  
  
 // end code
+
+## Using Ascent in Nyx
  
+Checkout Nyx:
+ 
+git clone --branch development https://github.com/AMReX-Codes/amrex.git
+git clone --branch task/2019_06_ascent_cyrush https://github.com/Alpine-DAV/Nyx.git
+ 
+Example Build Command (from my Cyrus' mac, using clang)
+ 
+cd Nyx/Exec/LyA/
+make AMREX_HOME={PATH_TO_AMREX_ABOVE}/amrex \
+     USE_OMP=FALSE COMP=clang USE_ASCENT_INSITU=TRUE \
+     ASCENT_HOME={PATH_TO_ASCENT_INSTALL}
+ 
+ 
+Example Run Command: (1 mpi task)
+ 
+./Nyx3d.llvm.PROF.ex inputs.rt max_step=3
+ 
+
