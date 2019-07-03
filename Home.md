@@ -5,7 +5,7 @@ cd ascent
 python scripts/uberenv/uberenv.py --install --spack-config-dir=scripts/uberenv/spack_configs/olcf/summit/
 ```
 
-Note when running I recommend loading: 
+Note load modules when running: 
 ```
 ml cuda/9.2.148
 ml gcc/5.4.0
