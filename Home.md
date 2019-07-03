@@ -1,5 +1,5 @@
 ### Summit + cuda + shared
-git clone --recursive git@github.com:Alpine-DAV/ascent.git
+git clone --recursive https://github.com/Alpine-DAV/ascent.git
 
 cd ascent
 
