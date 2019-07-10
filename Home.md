@@ -14,17 +14,19 @@ ml cmake/3.9.2
 
 2019-05
 ### NERSC Cori
-Public cori installs of ascent:
+We have public install of ascent on cori:
 
  /project/projectdirs/alpine/software/ascent/gnu/7.3.0/ascent-install/
 
+To use the gcc version, you need to run the following:
 ```
 module switch PrgEnv-intel PrgEnv-gnu
 export CRAYPE_LINK_TYPE=dynamic
 ```
+
 ### SNL Sky Bridge
 
-To build tpls and install ascent use:
+To build required thirdparty libraries and install ascent use:
 ```
 python scripts/uberenv/uberenv.py --install --spack-config-dir scripts/uberenv/spack_configs/snl/skybridge/
 ```
