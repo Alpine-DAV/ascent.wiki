@@ -1,9 +1,15 @@
 ### Summit + cuda + xl + static
+```
 git clone --recursive https://github.com/Alpine-DAV/ascent.git
 cd ascent
 python scripts/uberenv/uberenv.py --install --spec=%xl --spack-config-dir scripts/uberenv/spack_configs/olcf/summit-xl-cuda/ 
+```
 
-(currently requires csc320 group perms to access cmake, which can't be built with default xl on Summit)
+Requires csc320 group perms to access cmake, which can't be built with default xl on Summit.
+We are using the system cmake, but symlinked to avoid a bug with spack where spack can't use 
+a spack-built package as an external package in another spack instance. 
+
+
 
 ### Summit + cuda + shared
 ```
