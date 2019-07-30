@@ -11,7 +11,7 @@ a spack-built package as an external package in another spack instance.
 
 
 
-### Summit + cuda + shared
+### Summit + cuda + static
 ```
 git clone --recursive https://github.com/Alpine-DAV/ascent.git
 cd ascent
@@ -20,9 +20,9 @@ python scripts/uberenv/uberenv.py --install --spack-config-dir=scripts/uberenv/s
 
 Note load modules when building running: 
 ```
-ml cuda/9.2.148
+ml cuda/10.1.168 
 ml gcc/5.4.0
-ml cmake/3.9.2
+ml cmake/3.14.2
 ```
 
 2019-05
