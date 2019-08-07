@@ -12,18 +12,22 @@ a spack-built package as an external package in another spack instance.
 
 
 ### Summit + cuda + static
-```
-git clone --recursive https://github.com/Alpine-DAV/ascent.git
-cd ascent
-python scripts/uberenv/uberenv.py --install --spack-config-dir=scripts/uberenv/spack_configs/olcf/summit/
-```
-
 Note load modules when building running: 
 ```
 ml cuda/10.1.168 
 ml gcc/5.4.0
 ml cmake/3.14.2
 ```
+This applies for both section below.
+##ALPINE Members
+
+```
+git clone --recursive https://github.com/Alpine-DAV/ascent.git
+cd ascent
+python scripts/uberenv/uberenv.py --install --spack-config-dir=scripts/uberenv/spack_configs/olcf/summit/
+```
+
+
 
 2019-05
 ### NERSC Cori
