@@ -19,7 +19,7 @@ ml gcc/5.4.0
 ml cmake/3.14.2
 ```
 This applies for both section below.
-##ALPINE Members
+## ALPINE Members
 
 ```
 git clone --recursive https://github.com/Alpine-DAV/ascent.git
