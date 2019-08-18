@@ -27,4 +27,12 @@ This is the default Ascent that SW4 will build against, and no changes to the SW
 To build your own Ascent, you can follow the instructions here:
 https://github.com/Alpine-DAV/ascent/wiki#summit--gcc--cuda--static
 
+To point SW4 at the custom Ascent build, modify line 10 of the SW4 file
 
+```
+configs/make.inc
+```
+to point to your install
+```
+ASCENT_INSTALL_DIR=/gpfs/alpine/proj-shared/csc340/larsen/ascent/install
+```
