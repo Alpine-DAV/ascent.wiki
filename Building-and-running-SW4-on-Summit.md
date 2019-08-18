@@ -40,6 +40,14 @@ to point to your install
 ```
 ASCENT_INSTALL_DIR=/gpfs/alpine/proj-shared/csc340/larsen/ascent/install
 ```
+
+### Make
+```
+cd sw4
+make
+```
+The sw4 executable is built in the `optimize` directory and is called `sw4`.
+
 ## Running
 The current integration of SW4 has a hard coded visualization frequency of 100.
 This can be changed by altering the line: https://github.com/Alpine-DAV/sw4/blob/c7fb4db0e61dafe9aee347c1c5374557f2213cd3/src/solve.C#L56
@@ -59,14 +67,17 @@ ml cuda/10.1.168
 ml gcc/5.4.0
 ml cmake/3.14.2
 ```
-#### You need a input deck
+#### You need a input deck and rupture file
 
-The provide input deck needs to be copied into the launch directory. Its located at
+The provide input deck needs to be copied into the launch directory. They are located at
 
 ```
 /gpfs/alpine/proj-shared/csc340/larsen/sw4_deck/hayward-att-h200-ref.in
+/gpfs/alpine/proj-shared/csc340/larsen/sw4_deck/m6.5-20.0x13.0.s500.v5.1.srf
 ```
-It references files located in the same directory as above, but that should be fine.
+The input deck references files located in the same directory as above, but that should be fine.
+
+The rupture file (.srf) defines the earthquake.
 
 By default, the input deck will create about 100M zones, which is the typical problem size for 6 GPUs (1 summit node). To alter the deck for debugging change the h value at line 8:
 
@@ -85,5 +96,5 @@ For a default set of actions copy this file into the launch directory:
 Grab yourself and interactive node (or write a batch script)
 
 ```
-jsrun -n 6 -g 1 
+jsrun -n 6 -g 1 path_to_sw4 hayward-att-h200-ref.in
 ```
