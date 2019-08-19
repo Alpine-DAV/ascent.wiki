@@ -4,7 +4,7 @@ SW4 (Seismic Waves, 4th order) implements substantial capabilities for 3-D seism
 SW4 uses 3 domains (i.e., meshes) per rank. Two uniform domains and one curvilinear (structured grid with an explicit coordinate system).
 
 ## What does the data look like?
-![](https://imgur.com/nSRre2S)
+![](https://i.imgur.com/nSRre2S.png)
 
 ## Building
 
