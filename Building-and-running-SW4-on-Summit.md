@@ -98,7 +98,7 @@ For a default set of actions copy this file into the launch directory:
 ```
 
 #### launching
-Grab yourself and interactive node (`bsub -W 30 -nnodes 1 -P CSC340 -Is /bin/bash`) or write a batch script
+Gret yourself an interactive node (`bsub -W 30 -nnodes 1 -P CSC340 -Is /bin/bash`) or write a batch script
 
 ```
 jsrun -n 6 -g 1 path_to_sw4 hayward-att-h200-ref.in
