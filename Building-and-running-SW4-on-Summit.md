@@ -61,7 +61,7 @@ To run, go to the special place on summit that lets you write to files. In my te
 
 ### What do I need?
 
-#### You need modules, becuase Cray
+#### You need modules, because Cray (supplier of exascale)
 ```
 ml cuda/10.1.168 
 ml gcc/5.4.0
@@ -93,7 +93,7 @@ For a default set of actions copy this file into the launch directory:
 ```
 
 #### launching
-Grab yourself and interactive node (or write a batch script)
+Grab yourself and interactive node (`bsub -W 30 -nnodes 1 -P CSC340 -Is /bin/bash`) or write a batch script
 
 ```
 jsrun -n 6 -g 1 path_to_sw4 hayward-att-h200-ref.in
