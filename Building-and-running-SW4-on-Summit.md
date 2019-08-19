@@ -6,6 +6,8 @@ SW4 uses 3 domains (i.e., meshes) per rank. Two uniform domains and one curvilin
 ## What does the data look like?
 ![Vector plot of velocity or displacement](https://i.imgur.com/nSRre2S.png)
 
+![](https://i.imgur.com/Mq8qHMw.png)
+
 ## Building
 
 ### Repository
