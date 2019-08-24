@@ -29,6 +29,20 @@ Since queries and triggers are actions within ascent, they execute many times du
 * double: `pow(1.0,0.5)`, `magnitude(vec3(1.0, 2.0, 3.0) - coordinate(max("pressure")))`
 * vec3: `coordinate(max("pressure"))`
 
-
-
 # Variable expressions (computing a new field on the mesh)
+
+# Language Details
+
+## Type System
+There are types. 
+We try to detect type mismatches at "compile time", but some are deferred to "run time".
+
+## Attributes
+Any function can return an object(scalar or more complex type) that has attributes.
+We provide functions to access attributes, like the history function, 
+Example attributes:
+* History: named identifiers are evaluated each execution and we store the time history.
+* Location: mesh queries can return the spatial location of the result. `max("pressure")` has a location
+
+## Function Input Types
+Special type `any_type` for functions that look for attributes and anything else we can think of.
