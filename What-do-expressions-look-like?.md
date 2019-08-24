@@ -23,7 +23,7 @@ If `true`, a set of Ascent actions are executed.
 ## History
 Since queries and triggers are actions within ascent, they execute many times during a simulation run, and with that comes a time history of each query that can be accessed.
 
-Example syntax:
+## Syntax
 * bool: `max("pressure") > 10.0`
 * integer: `1 + 1`
 * double: `pow(1.0,0.5)`, `magnitude(vec3(1.0, 2.0, 3.0) - coordinate(max("pressure")))`
