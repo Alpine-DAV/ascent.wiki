@@ -34,8 +34,8 @@ Since queries and triggers are actions within ascent, they execute many times du
 # Language Details
 ## Definitions
 * `compile time`: This is a 2-phase pass
- * parse the text and create AST.
- *`build_graph` ie, create the flow graph that we can execute.
+    * parse the text and create AST.
+    * `build_graph` ie, create the flow graph that we can execute.
 * `runtime`: execution of the flow graph
 
 ## Type System
