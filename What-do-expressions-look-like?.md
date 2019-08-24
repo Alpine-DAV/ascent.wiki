@@ -32,6 +32,9 @@ Since queries and triggers are actions within ascent, they execute many times du
 # Variable expressions (computing a new field on the mesh)
 
 # Language Details
+## Definitions
+* `compile time`: This is a 2-phase pass. 1) parse the text and create AST. 2) `build_graph` ie, create the flow graph that we can execute.
+* `runtime`: execution of the flow graph
 
 ## Type System
 There are types. 
