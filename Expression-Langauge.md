@@ -1,6 +1,7 @@
 # Integral Types
 * integer
 * double
+* bool: Note: only produced as the result of a comparison. Not sure we need keywords `true` and `false` since I don't see how we would use it in practice.
 
 # Binary Operators
 * Math: `-`, `+`, `*`, `/`, `%`
