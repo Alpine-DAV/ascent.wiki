@@ -7,11 +7,11 @@
 * bool: Note: only produced as the result of a comparison. Not sure we need keywords `true` and `false` since I don't see how we would use it in practice.
 
 ## Objects
-Functions can return more objects that contain values and attributes.
+Functions can return objects that contain values and attributes.
 
 Idea: currently, vector math, e.g. `v1+v2` is implemented in the binary op code. Perhaps there is a way that we can define `objects` in such a way that it contains the code that defines supported ops like an overloaded operator in c++.
 
-### Simple Object Exmaples
+### Simple Objects: values only
 * Vector: a 3D vector created with the `vector` function, e.g., `vector(0,1,0)`.
 
 # Operators
