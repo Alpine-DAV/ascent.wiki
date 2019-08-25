@@ -1,1 +1,3 @@
-Test.
+# Integral Types
+* integer
+* double
