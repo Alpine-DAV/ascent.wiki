@@ -16,7 +16,7 @@ Idea: currently, vector math, e.g. `v1+v2` is implemented in the binary op code.
 ### Simple Objects: values only
 * Vector: a 3D vector created with the `vector` function, e.g., `vector(0,1,0)`.
 
-### Complex Objects: might not have value.
+### Complex Objects: might not have a value.
 * Histogram: contains bin counts, min values, max values, bin deltas. Values are extracted via functions.
 
 # Operators
