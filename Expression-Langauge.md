@@ -19,12 +19,60 @@ Idea: currently, vector math, e.g. `v1+v2` is implemented in the binary op code.
 ### Complex Objects: might not have a value.
 * Histogram: contains bin counts, min values, max values, bin deltas. Values are extracted via functions.
 
+## Other
+anytype: An internal type used by the language to allow functions to take in arguments of any type and return values of any type. This is used by functions like `history` and `position`.
+ 
 # Operators
 
 ## Binary Operators
 * Math: `-`, `+`, `*`, `/`, `%`
 * Comparison: `==`, `>=`, `<=`, `!=`, `>`, `<`
-* Boolean: not implemented. We had the goal of being python like so maybe these should be `and`, `or` , and `not`, as opposed to `&&`, `||`, and `!`. For JIT, we can just substitute whatever we need back in. Note: `not` is a unary operator.
+* Boolean: `and`, `or` , `not`. For JIT, we can just substitute whatever we need back in. Note: `not` is a unary operator.
 
 ## Unary Operators
 * `-`
+
+# Functions
+
+## Arguments
+Functions take a list of arguments, a subset of which are optional. Arguments are passed in the form of comma separated positional arguments followed by comma separated named arguments. The named arguments must come after all the positional arguments but the order in which the named arguments are specified has no effect.
+
+## Supported Functions
+
+##### `scalar avg(meshvar arg1)`
+Return the field average of a mesh variable.
+
+##### `scalar max(scalar arg1, scalar arg2)`
+Return the maximum of two scalars.
+
+##### `scalar max(meshvar arg1)`
+Return the maximum value from the meshvar.
+Its position is also stored and is accessible via the `position` function.
+
+##### `scalar min(scalar arg1, scalar arg2)`
+Return the minimum of two scalars.
+
+##### `scalar min(meshvar arg1)`
+Return the minimum value from the meshvar.
+Its position is also stored and is accessible via the `position` function.
+
+##### `vector position(anytype position)`
+Return the 3D position vector for the input value.
+
+##### `scalar cycle()`
+Return the current simulation cycle.
+
+##### `vector vector(scalar arg1, scalar arg2, scalar arg3)`
+Return a vector with the input values.
+
+##### `scalar magnitude(vector arg1)`
+Return the magnitude of the input vector.
+
+##### `histogram histogram(meshvar arg1, scalar num_bins[optional], scalar min_val[optional], scalar max_val[optional])`
+Return a histogram of the mesh variable. 
+* `num_bins` defaults to `256`
+* `min_val` defaults to `min(arg1)`
+* `max_val` defaults to `max(arg1)`
+
+##### `anytype history(anytype expr_name, scalar index)`
+Returns the value of an expression from `index` evaluations ago. `expr_name` should be the name of an expression that was evaluated in the past and `index` should be an integer less than the number of past evaluations.
