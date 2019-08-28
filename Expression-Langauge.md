@@ -20,7 +20,7 @@ Idea: currently, vector math, e.g. `v1+v2` is implemented in the binary op code.
 * Histogram: contains bin counts, min values, max values, bin deltas. Values are extracted via functions.
 
 ## Other
-anytype: An internal type used by the language to allow functions to take in arguments of any type and return values of any type. This is used by functions like `history` and `position`.
+* anytype: An internal type used by the language to allow functions to take in arguments of any type and return values of any type. This is used by functions like `history` and `position`.
  
 # Operators
 
