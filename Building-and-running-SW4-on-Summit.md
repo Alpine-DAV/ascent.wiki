@@ -14,6 +14,7 @@ SW4 uses 3 domains (i.e., meshes) per rank. Two uniform domains and one curvilin
 
 ```
 git clone https://github.com/Alpine-DAV/sw4.git
+cd sw4
 git checkout ascent
 ```
 
