@@ -44,6 +44,14 @@ cd ascent
 python scripts/uberenv/uberenv.py --install --spack-config-dir=scripts/uberenv/spack_configs/olcf/summit/
 ```
 
+### LLNL Lassen GCC+ MFEM
+
+```
+git clone --recursive https://github.com/Alpine-DAV/ascent.git
+cd ascent
+python scripts/uberenv/uberenv.py --spec="%gcc+mfem" --install --prefix="build"
+cd build/ascent-install
+```
 
 
 2019-05
