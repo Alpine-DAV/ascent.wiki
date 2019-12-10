@@ -92,6 +92,8 @@ grid x=100e3 y=100e3 z=30e3 h=200  lat=38.33 lon=-122.075 az=143.6380001671 proj
 ```
 The higher the value, the smaller the mesh. `h=500` creates about 8M zones and a run with 6 GPUs will finish in less than 10 minutes.
 
+Through a process of trial and error the number of mesh points approximately follows this equation: num_points = 678745400000000*h^-2.993227.
+
 #### Ascent Actions
 For a default set of actions copy this file into the launch directory:
 ```
