@@ -10,8 +10,6 @@ We are using the system cmake, but symlinked to avoid a bug with spack where spa
 a spack-built package as an external package in another spack instance. 
 
 
-New ?
-`python scripts/uberenv/uberenv.py --install --spec="%xl+cuda~shared" --spack-config-dir scripts/uberenv/spack_configs/olcf/summit/ `
 
 ### Summit + GCC + cuda + static
 Note load modules when building running: 
