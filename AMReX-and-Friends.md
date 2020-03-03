@@ -96,7 +96,7 @@ To actually use Ascent, here is the integration  code
 Checkout Nyx:
 ``` 
 git clone --branch development https://github.com/AMReX-Codes/amrex.git
-git clone --branch ascent https://github.com/Alpine-DAV/Nyx.git
+git clone --branch ascent https://github.com/AMReX-Astro/Nyx.git
 ```
  
 Example Build Command (from my Cyrus' mac, using clang)
