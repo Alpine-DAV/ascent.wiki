@@ -4,26 +4,22 @@ General WrapX build instructions: https://ecp-warpx.github.io/installation.html
  
 Repos:
  
-AMReX (Use this instead of what the instructions suggest)
+AMReX
 - repo https://github.com/Alpine-DAV/amrex.git
-- branch: task/2018_06_add_blueprint_and_ascent
+- branch: development
  
 PICASR: (Use as instructions suggest)
 - repo: https://bitbucket.org/berkeleylab/picsar.git
 - branch: master
  
-WarpX: (LBL folks need to add you to access the repo, use as instructions suggest)
-- repo https://bitbucket.org/berkeleylab/warpx.git
+WarpX:
+- repo https://github.com/ECP-WarpX/WarpX.git
 - branch: master
- 
-(Note: I think this is now on github?)
- 
- 
+  
 Here is my example build (make command) that I used on my mac laptop (make sure you have mpicc in your path)
  
 make COMP=clang USE_OMP=FALSE \
-           USE_CONDUIT=TRUE USE_ASCENT=TRUE     \
-           CONDUIT_DIR={path to conduit install}  \
+           USE_ASCENT_INSITU=TRUE \
            ASCENT_DIR={path to ascent install}
  
 This will build an exe called something like "Bin/main3d.llvm.TPROF.MPI.ex"
