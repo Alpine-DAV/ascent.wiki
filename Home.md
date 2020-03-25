@@ -57,6 +57,18 @@ ml cmake/3.14.2
 cmake -C ../uberenv_libs/*.cmake ../src
 make
 ```
+### Summit GCC + Static + OpenMP (No Cuda)
+Public install:
+
+`$WORLDWORK/csc340/software/ascent/current/summit/openmp`
+
+Built using:
+```
+python scripts/uberenv/uberenv.py --spec="%gcc" \
+       --install \
+       --spack-config-dir="scripts/uberenv/spack_configs/olcf/summit_openmp/" \
+       --prefix=$WORLDWORK/csc340/software/ascent/0.5.2-pre/summit/openmp
+```
 
 ### LLNL Lassen GCC+ MFEM
 
