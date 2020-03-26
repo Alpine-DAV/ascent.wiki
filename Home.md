@@ -60,15 +60,11 @@ make
 ### Summit GCC + Static + OpenMP (No Cuda)
 Public install:
 
-`$WORLDWORK/csc340/software/ascent/current/summit/openmp`
+`$WORLDWORK/csc340/software/ascent/current/summit/openmp/gnu`
 
 Built using:
-```
-python scripts/uberenv/uberenv.py --spec="%gcc" \
-       --install \
-       --spack-config-dir="scripts/uberenv/spack_configs/olcf/summit_openmp/" \
-       --prefix=$WORLDWORK/csc340/software/ascent/0.5.2-pre/summit/openmp
-```
+
+https://github.com/Alpine-DAV/ascent/blob/develop/scripts/spack_install/summit_gcc_6.4.0_openmp_install.sh
 
 ### LLNL Lassen GCC+ MFEM
 
