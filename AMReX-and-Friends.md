@@ -1,11 +1,11 @@
 ## Using Ascent in WarpX
  
-General WrapX build instructions: https://ecp-warpx.github.io/installation.html
+General WrapX build instructions: https://warpx.readthedocs.io/en/latest/building/building.html
  
 Repos:
  
 AMReX
-- repo https://github.com/Alpine-DAV/amrex.git
+- repo https://github.com/AMReX-Codes/amrex.git
 - branch: development
  
 PICASR: (Use as instructions suggest)
@@ -15,6 +15,14 @@ PICASR: (Use as instructions suggest)
 WarpX:
 - repo https://github.com/ECP-WarpX/WarpX.git
 - branch: master
+
+```
+mkdir warpx_directory
+cd warpx_directory
+git clone https://github.com/ECP-WarpX/WarpX.git
+git clone https://bitbucket.org/berkeleylab/picsar.git
+git clone --branch development https://github.com/AMReX-Codes/amrex.git
+```
   
 Here is my example build (make command) that I used on my mac laptop (make sure you have mpicc in your path)
  
