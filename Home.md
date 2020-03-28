@@ -19,23 +19,6 @@ ml gcc/6.4.0
 ml cmake/3.14.2
 ```
 This applies for both section below.
-#### Using pre-built dependencies (ALPINE members csc340)
-Members can use the pre-built dependencies that exist in the project directory.
-
-```
-/gpfs/alpine/proj-shared/csc340/larsen/ascent_deps_gcc_cuda.cmake
-```
-The location of the installed dependencies are contained inside this cmake file. To build Ascent against this:
-
-```
-git clone --recursive https://github.com/Alpine-DAV/ascent.git
-cd ascent
-mkdir build
-cd build
-cmake -C /gpfs/alpine/proj-shared/csc340/larsen/ascent_deps_gcc_cuda.cmake ../src
-make
-```
-Its also possible to copy this file and substitute your own versions of the dependencies, assuming you built with the same compilers, statically, with the same version of cuda.
 
 #### Using Ascent's build system to install
 ```
