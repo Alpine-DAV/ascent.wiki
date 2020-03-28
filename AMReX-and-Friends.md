@@ -34,7 +34,7 @@ This will build an exe called something like "Bin/main3d.llvm.TPROF.MPI.ex"
  
 For input I am using the "Plasma Wakefield example w/o mesh refinement" from:
  
-https://ecp-warpx.github.io/running_cpp/examples.html
+https://warpx.readthedocs.io/en/latest/running_cpp/how_to_run.html
  
 To actually use Ascent, here is the integration  code
  
