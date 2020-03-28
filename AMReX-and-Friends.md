@@ -25,10 +25,10 @@ git clone --branch development https://github.com/AMReX-Codes/amrex.git
 ```
   
 Here is my example build (make command) that I used on my mac laptop (make sure you have mpicc in your path)
- 
-make COMP=clang USE_OMP=FALSE \
-           USE_ASCENT_INSITU=TRUE \
-           ASCENT_DIR={path to ascent install}
+
+``` 
+make COMP=clang USE_OMP=FALSE USE_ASCENT_INSITU=TRUE ASCENT_DIR=path_to_ascent_install CONDUIT_DIR=path_to_conduit_install
+```
  
 This will build an exe called something like "Bin/main3d.llvm.TPROF.MPI.ex"
  
