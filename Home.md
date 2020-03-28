@@ -15,7 +15,7 @@ a spack-built package as an external package in another spack instance.
 Note load modules when building running: 
 ```
 ml cuda/10.1.168 
-ml gcc/5.4.0
+ml gcc/6.4.0
 ml cmake/3.14.2
 ```
 This applies for both section below.
@@ -52,7 +52,7 @@ python scripts/uberenv/uberenv.py --spack-config-dir=scripts/uberenv/spack_confi
 mkdir build
 cd build
 ml cuda/10.1.168 
-ml gcc/5.4.0
+ml gcc/6.4.0
 ml cmake/3.14.2
 cmake -C ../uberenv_libs/*.cmake ../src
 make
