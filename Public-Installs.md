@@ -9,7 +9,7 @@
 
 * /global/project/projectdirs/alpine/software/ascent/2020-08-13/cori/gnu/ascent-install
 
-** LLNL RZ Toss 3 **
+**LLNL RZ TOSS 3**
 * /usr/gapps/conduit/software/ascent/2020-08-13/toss_3_x86_64_ib/openmp/gnu/ascent-install/
 
 
