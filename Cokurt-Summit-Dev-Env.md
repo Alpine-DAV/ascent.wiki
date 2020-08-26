@@ -1,9 +1,20 @@
+# Ascent + Pele Workflow
+The intended workflow for development is, at a high level, a two step process.
+1. Run pele with a CPU version of ascent to save out data files (hdf5) using the ascent integration.
+2) Use Ascent's replay utility to feed those hdf5 files through the GPU version of Ascent into the cokurt filter.
+
+We can all use the hdf5 files that are produced from Pele+Ascent. 
+That said, there may be reasons to re-run the simulation. 
+For example, we may need to save out a different set of variables or fix any issues with export in Ascent.
+
 # Ascent Dependencies
 I have installed the dependencies for both cuda and non-cuda versions of ascent in:
 `/gpfs/alpine/world-shared/csc340/cokurt/`
 
 The idea is to build your own version of Ascent for development and running. 
 For the cokurt code, you will need to build the cuda version of Ascent.
+
+## Building GPU version of Ascent for development
 
 ### Cuda CMake file:
 `/gpfs/alpine/world-shared/csc340/cokurt/ascent_cuda/uberenv_libs/login3-linux-rhel7-power9le-gcc@6.4.0-ascent.cmake`
@@ -23,6 +34,7 @@ ml cmake/3.14.2
 ```
 git clone --recursive https://github.com/Alpine-DAV/ascent.git
 cd ascent
+git checkout cokurt
 mkdir build
 cd build
 cmake -C /gpfs/alpine/world-shared/csc340/cokurt/ascent_cuda/uberenv_libs/login3-linux-rhel7-power9le-gcc@6.4.0-ascent.cmake ../src
