@@ -74,3 +74,13 @@ In order to call the `learn` filter, use the following actions:
          - rho.Y(H2O)
          - temp
 ```
+
+### Running on GPU Nodes
+To get an interactive session:
+```
+bsub -W 30 -nnodes 1 -P CSC340 -Is /bin/bash
+```
+
+`-W` is the number of minutes. `-P` is the project number to charge the time against.
+You can use one node, if you want to take MPI out of the equation, but for speed, I would recommend using 2-4 nodes,
+which means you are using 12-24 GPUs.
