@@ -44,7 +44,8 @@ make
 ## Data
 I put a single time step in a public directory.
 I am re-running the simulation with 1 layer of ghost, 
-and this time the I filled the ghosts with valid data (`mf.FillBoundary()`).
+and this time I filled the ghosts with valid data (`mf.FillBoundary()`).
+This data should be a good start for testing that you can execute the `learn` filter.
 ```
 /gpfs/alpine/world-shared/csc340/cokurt/pele_970.tar.gz
 ```
