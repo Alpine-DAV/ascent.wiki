@@ -49,4 +49,9 @@ This data should be a good start for testing that you can execute the `learn` fi
 ```
 /gpfs/alpine/world-shared/csc340/cokurt/pele_970.tar.gz
 ```
+Inside the tar file is a `.root` file and a directory containing all of the simulation domains.
 
+## Using Replay
+The replay utility is located here:
+``build/utilities/replay/``
+Information about how to use it can be found in the [documentation](https://ascent.readthedocs.io/en/latest/Utilities.html#id2).
