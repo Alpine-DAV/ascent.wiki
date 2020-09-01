@@ -30,7 +30,7 @@ ml gcc/6.4.0
 ml cmake/3.14.2
 ```
 
-### Clone
+### Clone and Build
 ```
 git clone --recursive https://github.com/Alpine-DAV/ascent.git
 cd ascent
@@ -41,5 +41,11 @@ cmake -C /gpfs/alpine/world-shared/csc340/cokurt/ascent_cuda/uberenv_libs/login3
 make
 ```
 
-
+## Data
+I put a single time step in a public directory.
+I am re-running the simulation with 1 layer of ghost, 
+and this time the I filled the ghosts with valid data (`mf.FillBoundary()`).
+```
+/gpfs/alpine/world-shared/csc340/cokurt/pele_970.tar.gz
+```
 
