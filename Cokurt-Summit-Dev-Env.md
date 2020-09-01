@@ -55,3 +55,22 @@ Inside the tar file is a `.root` file and a directory containing all of the simu
 The replay utility is located here:
 ``build/utilities/replay/``
 Information about how to use it can be found in the [documentation](https://ascent.readthedocs.io/en/latest/Utilities.html#id2).
+
+### Using the learn filter
+In order to call the `learn` filter, use the following actions:
+```
+-
+  action: "add_extracts"
+  extracts:
+    e1:
+      type: "learn"
+      params:
+        fields:
+         - rho.Y(NC12H26)
+         - rho.Y(HO2)
+         - rho.Y(OH)
+         - rho.Y(CH2O)
+         - rho.Y(C12H24)
+         - rho.Y(H2O)
+         - temp
+```
