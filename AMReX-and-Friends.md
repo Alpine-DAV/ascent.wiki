@@ -113,7 +113,8 @@ make AMREX_HOME={PATH_TO_AMREX_ABOVE}/amrex \
 ```
 Example command 2:
 ```
-make USE_ASCENT_INSITU=TRUE USE_ASCENT=TRUE ASCENT_DIR=/usr/workspace/showcase/valentine/ascent-1/install/ USE_OMP=TRUE COMP=gnu USE_HEATCOOL=FALSE USE_CONDUIT=TRUE CONDUIT_DIR=/usr/workspace/showcase/valentine/ascent-1/uberenv_libs/spack/opt/spack/linux-rhel7-broadwell/gcc-4.9.3/conduit-master-4pio2dyclyd2vxgh7ncc5l5sflzgywag/ -j```
+make USE_ASCENT_INSITU=TRUE USE_ASCENT=TRUE ASCENT_DIR=/usr/workspace/showcase/valentine/ascent-1/install/ USE_OMP=TRUE COMP=gnu USE_HEATCOOL=FALSE USE_CONDUIT=TRUE CONDUIT_DIR=/usr/workspace/showcase/valentine/ascent-1/uberenv_libs/spack/opt/spack/linux-rhel7-broadwell/gcc-4.9.3/conduit-master-4pio2dyclyd2vxgh7ncc5l5sflzgywag/ -j
+```
 
 Example Run Command: (1 mpi task)
  
