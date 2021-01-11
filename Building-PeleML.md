@@ -27,6 +27,11 @@ cd PeleLM/Exec/RegTests/FlameSheet
 
 Next you will need to edit the make file to point at your ascent install on line 39.
 
+Additionally, sundials linking is not rpath'd, so you will have to put the sundials lib path into your `LD_LIBRARY_PATH`. For me, it was located here:
+```
+$(PELE_PHYSICS_HOME)/ThirdParty/INSTALL/gcc/lib/
+```
+
 Ascent is hooked into the same path as the checkpoint calls, so it will execute at the same frequency.
 
 Running:
