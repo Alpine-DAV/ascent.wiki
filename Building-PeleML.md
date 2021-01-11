@@ -23,7 +23,9 @@ make USE_MPI=TRUE AMREX_HOME=../../amrex
 cd ../..
 
 cd PeleLM/Exec/RegTests/FlameSheet
+make AMREX_HOME=/gpfs/alpine/proj-shared/csc340/larsen/pele_test_build/amrex/
 ```
+Note: AMREX_HOME must be specified because some paths in the Pele makefiles don't respect the defaults. For me it built without it, but just to avoid warnings you should specify it.
 
 Next you will need to edit the make file to point at your ascent install on line 39.
 
