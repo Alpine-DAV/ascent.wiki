@@ -38,5 +38,5 @@ Ascent is hooked into the same path as the checkpoint calls, so it will execute 
 
 Running:
 ```
-jsrun -n 1 ./PeleLM2d.gnu.DEBUG.MPI.ex inputs.2d-regt
+jsrun -n 4 ./PeleLM3d.gnu.MPI.ex inputs.2d-regt
 ```
