@@ -1,4 +1,7 @@
 ```
+ml gcc/6.4.0
+ml cmake/3.14.2
+
 git clone --recursive git@github.com:Alpine-DAV/PeleLM.git
 cd PeleLM
 git checkout ascent
