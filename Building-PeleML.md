@@ -43,3 +43,8 @@ Running:
 ```
 jsrun -n 4 ./PeleLM3d.gnu.MPI.ex inputs.3d-regt
 ```
+
+Note: amrex adds system signal handlers for floating point errors. This means that any floating point exception, which are normally ignored, cause the entire run to crash. You can override this behavior by adding the following line to the input deck:
+```
+amrex.signal_handling = 0
+```
