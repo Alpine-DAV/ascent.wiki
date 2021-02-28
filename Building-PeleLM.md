@@ -9,7 +9,6 @@ cd ..
 
 git clone git@github.com:Alpine-DAV/IAMR.git
 cd IAMR
-git checkout ascent
 cd ..
 
 git clone https://github.com/Alpine-DAV/amrex.git
