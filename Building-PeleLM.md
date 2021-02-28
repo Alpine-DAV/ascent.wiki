@@ -18,10 +18,10 @@ cd ..
 git clone https://github.com/AMReX-Combustion/PelePhysics.git
 ```
 
-PelePhysics needs sundials
+PelePhysics needs sundials(if not building with cuda set `USE_CUDA=FALSE`)
 ```
 cd PelePhysics/ThirdParty
-make USE_MPI=TRUE AMREX_HOME=../../amrex
+make USE_MPI=TRUE USE_CUDA=TRUE AMREX_HOME=../../amrex
 cd ../..
 
 cd PeleLM/Exec/RegTests/FlameSheet
