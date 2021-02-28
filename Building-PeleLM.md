@@ -28,6 +28,7 @@ cd PeleLM/Exec/RegTests/FlameSheet
 make AMREX_HOME=/gpfs/alpine/proj-shared/csc340/larsen/pele_test_build/amrex/
 ```
 Note: if building with CUDA, change line 18 of the make file to `USE_CUDA=TRUE`
+Set the `ASCENT_HOME` on line 38 to the install directory of Ascent.
 
 Note: AMREX_HOME must be specified because some paths in the Pele makefiles don't respect the defaults. For me it built without it, but just to avoid warnings you should specify it.
 
