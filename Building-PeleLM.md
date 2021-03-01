@@ -17,7 +17,7 @@ git checkout ascent
 cd ..
 git clone https://github.com/AMReX-Combustion/PelePhysics.git
 cd PelePhysics
-git checkout 3bd0f5ee4a506b33ba9b86e3ba4adb2593199571
+git checkout cd6fe50f048635b92a9884ac675dfd79ff9150a9
 ```
 
 PelePhysics needs sundials(if not building with cuda set `USE_CUDA=FALSE`)
