@@ -22,7 +22,17 @@ root@e405e7c5c09d:/build_test_non_cuda# spack debug report
         735        filter_file(u'\uFEFF', '', 'linalg/hiop.hpp')
 ```
 
+cuda tangles, such as:
 
+```
+bin/spack spec raja+cuda
+Input spec
+--------------------------------
+raja+cuda
+Concretized
+--------------------------------
+==> Error: There are no valid versions for cuda that match ':'
+```
 
 
 2020-01
