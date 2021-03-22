@@ -20,7 +20,7 @@ spack find -cvl
 spack install -j 20
 ```
 
-== cleanup env ==
+## cleanup
 ```
 spack env deactivate 
 rm -rf spack.lock .spack-env/
