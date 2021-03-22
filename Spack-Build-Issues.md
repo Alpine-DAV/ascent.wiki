@@ -25,7 +25,7 @@ root@e405e7c5c09d:/build_test_non_cuda# spack debug report
 
 
 
-
+2020-01
 
 with clang on sierra, python builds w/o ctypes support: This causes py-setuptools to fail. 
 ```
