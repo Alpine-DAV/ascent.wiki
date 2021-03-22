@@ -1,21 +1,21 @@
-== zero ==
+## zero
 make sure to load spack bash script for your spack instance 
 
 
-== setup and activate env ==
+## setup and activate env
 ```
 spack env create -d .
 spack env activate .
 ```
 
 
-== solidify and view ==
+## solidify and view
 ```
 spack concretize 
 spack find -cvl
 ```
 
-== install ==
+## install
 ```
 spack install -j 20
 ```
