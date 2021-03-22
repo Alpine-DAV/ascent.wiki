@@ -34,6 +34,8 @@ Concretized
 ==> Error: There are no valid versions for cuda that match ':'
 ```
 
+if libxml2 is not an external package, the hwloc build fails. Solution: add libxml2 as external package in ci containers 
+
 
 2020-01
 
