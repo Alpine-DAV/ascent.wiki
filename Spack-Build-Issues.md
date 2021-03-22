@@ -1,3 +1,32 @@
+2021-03-22
+
+spack build of mfem on develop (ubuntu 18.04, python 2)
+
+```
+root@e405e7c5c09d:/build_test_non_cuda# spack debug report
+* **Spack:** 0.9-17078-ef43ae1575
+* **Python:** 2.7.17
+* **Platform:** linux-ubuntu18.04-zen2
+* **Concretizer:** original
+```
+
+```
+###################################################################################################################################################################################### 100.0%
+==> Error: UnicodeEncodeError: 'ascii' codec can't encode character u'\ufeff' in position 0: ordinal not in range(128)
+
+/spack/var/spack/repos/builtin/packages/mfem/package.py:733, in patch:
+        731    def patch(self):
+        732        # Remove the byte order mark since it messes with some compilers
+  >>    733        filter_file(u'\uFEFF', '', 'fem/gslib.hpp')
+        734        filter_file(u'\uFEFF', '', 'fem/gslib.cpp')
+        735        filter_file(u'\uFEFF', '', 'linalg/hiop.hpp')
+```
+
+
+
+
+
+
 with clang on sierra, python builds w/o ctypes support: This causes py-setuptools to fail. 
 ```
 ==> '/p/gpfs1/cyrush/2018.11.ascent.xlc/ascent/uberenv_libs/spack/opt/spack/linux-rhel7-ppc64le/clang-coral/python-2.7.15-nc4tjupjudvrdyck4mj53i33p3q4tk5u/bin/python2.7' '-s' 'setup.py' '--no-user-cfg' 'build'
