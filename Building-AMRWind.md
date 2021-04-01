@@ -5,6 +5,6 @@ git checkout ascent
 cd amr-wind
 mkdir build
 cd build
-cmake .. -DAMR_WIND_ENABLE_ASCENT=ON -DASCENT_DIR=path_to_ascent_install
+cmake .. -DAMR_WIND_ENABLE_ASCENT=ON -DASCENT_DIR=path_to_ascent_install -DAMR_WIND_ENABLE_MPI=ON
 make
 ```
