@@ -2,7 +2,7 @@ WARNING: do not use openmp for anything.
 
 AMR Wind requires a c++14 compiler.
 ```
-git checkout --recursive git@github.com:Alpine-DAV/amr-wind.git
+git checkout --recursive https://github.com/Alpine-DAV/amr-wind.git
 git checkout ascent
 cd amr-wind
 mkdir build
