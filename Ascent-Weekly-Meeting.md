@@ -16,3 +16,8 @@ Invite List:
 
 (more to come ...)
 
+Potential First Meeting: 
+Wed Oct 13th at 12pm - 1pm pacific
+
+
+
