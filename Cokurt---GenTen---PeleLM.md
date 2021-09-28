@@ -1,11 +1,11 @@
 ```
-ml cuda/10.1.168 
-ml gcc/6.4.0
-ml cmake/3.14.2
+ml cuda/11.0.2 
+ml gcc/9.1.0
+ml cmake/3.20.2
 git clone --recursive https://github.com/Alpine-DAV/ascent.git
 cd ascent
 git checkout genten
-python scripts/uberenv/uberenv.py --spack-config-dir=./scripts/uberenv/spack_configs/olcf/summit_openmp/ --spec="+genten~vtkh~python~openmp ^conduit@0.7.1~python"
+python scripts/uberenv/uberenv.py --spack-config-dir=./scripts/uberenv_configs/spack_configs/configs/olcf/summit --spec="+genten"
 mkdir build
 mkdir install
 cd build 
@@ -14,3 +14,5 @@ make install
 cd ../..
 
 ```
+
+Note: the cmake file in uberenv_libs will be named differently.
