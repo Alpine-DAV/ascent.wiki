@@ -14,9 +14,9 @@ a spack-built package as an external package in another spack instance.
 ### Summit + GCC + cuda + static
 Note load modules when building running: 
 ```
-ml cuda/10.1.168 
-ml gcc/6.4.0
-ml cmake/3.14.2
+ml cuda/11.0.2 
+ml gcc/9.1.0
+ml cmake/3.20.2
 ```
 This applies for both section below.
 
@@ -24,19 +24,19 @@ This applies for both section below.
 ```
 git clone --recursive https://github.com/Alpine-DAV/ascent.git
 cd ascent
-python scripts/uberenv/uberenv.py --install --spack-config-dir=scripts/uberenv/spack_configs/olcf/summit/
+python scripts/uberenv/uberenv.py --spack-config-dir=./scripts/uberenv_configs/spack_configs/configs/olcf/summit
 ```
 
 #### Using Ascent's build system to create build environment
 ```
 git clone --recursive https://github.com/Alpine-DAV/ascent.git
 cd ascent
-python scripts/uberenv/uberenv.py --spack-config-dir=scripts/uberenv/spack_configs/olcf/summit/
+python ./scripts/uberenv/uberenv.py --spack-config-dir=./scripts/uberenv_configs/spack_configs/configs/olcf/summit
 mkdir build
 cd build
-ml cuda/10.1.168 
-ml gcc/6.4.0
-ml cmake/3.14.2
+ml cuda/11.0.2 
+ml gcc/9.1.0
+ml cmake/3.20.2
 cmake -C ../uberenv_libs/*.cmake ../src
 make
 ```
