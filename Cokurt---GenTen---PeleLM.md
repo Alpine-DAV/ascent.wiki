@@ -4,7 +4,7 @@ Currently, we are building the GenTen libs and VTK-m, and building VTK-m cannot 
 ```
 bsub -XF -W 120 -nnodes 1 -P CSC340 -Is /bin/bash
 ```
-When the allocation is granted, you will have 120m minute to complete the build, and as of the time of this writing (9/28/2021), it will be enough time to build vtkm. You will only have to build the dependencies once, and any changes to ascent can be compiled on the login node (with the correct modules loaded). 
+When the allocation is granted, you will have 120 minute to complete the build, and as of the time of this writing (9/28/2021), it will be enough time to build vtkm. You will only have to build the dependencies once, and any changes to ascent can be compiled on the login node (with the correct modules loaded). 
 
 ```
 ml cuda/11.0.2 
@@ -25,3 +25,27 @@ cd ../..
 
 Note: the cmake file in uberenv_libs will be named differently.
 
+## Building Pele with a Make-based build system
+Neither GenTen nor Kokkos natively integrate with a Make build system. While Ascent provides a path for this, we are not currently maintaining a path for this in the file:
+
+```
+ascent_install_path/share/ascent/ascent_config.mk
+```
+
+To add the correct lines to link against Kokkos and GenTen (and its cublas deps) the several libraries need to be added to the `ASCENT_VTKM_LIB_FLAGS` variable.
+
+```
+    ASCENT_VTKM_LIB_FLAGS = -L $(ASCENT_VTKM_DIR)/lib \
+                            -lvtkm_rendering-$(ASCENT_VTKM_VERSION) \
+                            -lvtkm_filter_contour-$(ASCENT_VTKM_VERSION) \
+                            -lvtkm_filter_gradient-$(ASCENT_VTKM_VERSION) \
+                            -lvtkm_filter_extra-$(ASCENT_VTKM_VERSION) \
+                            -lvtkm_filter_common-$(ASCENT_VTKM_VERSION) \
+                            -lvtkm_worklet-$(ASCENT_VTKM_VERSION) \
+                            -lvtkm_source-$(ASCENT_VTKM_VERSION) \
+                            -lvtkm_io-$(ASCENT_VTKM_VERSION) \
+                            -lvtkm_lodepng-$(ASCENT_VTKM_VERSION) \
+                            -lvtkm_cont-$(ASCENT_VTKM_VERSION) \
+                            -lvtkmdiympi_nompi \
+														/gpfs/alpine/world-shared/csc340/cokurt/ascent_genten/ascent/uberenv_libs/spack/opt/spack/linux-rhel8-power9le/gcc-9.1.0/genten-master-wwhycryv3yextg625h5sr2ybzgvtzzr2/lib64/libgt_higher_moments.a /gpfs/alpine/world-shared/csc340/cokurt/ascent_genten/ascent/uberenv_libs/spack/opt/spack/linux-rhel8-power9le/gcc-9.1.0/genten-master-wwhycryv3yextg625h5sr2ybzgvtzzr2/lib64/libgentenlib.a /gpfs/alpine/world-shared/csc340/cokurt/ascent_genten/ascent/uberenv_libs/spack/opt/spack/linux-rhel8-power9le/gcc-9.1.0/genten-master-wwhycryv3yextg625h5sr2ybzgvtzzr2/lib64/libgenten_mathlibs_c.a /gpfs/alpine/world-shared/csc340/cokurt/ascent_genten/ascent/uberenv_libs/spack/opt/spack/linux-rhel8-power9le/gcc-9.1.0/kokkos-3.4.00-b3gns6simasdq7qtmp5fnnv6le7dzwpn/lib64/libkokkoscontainers.a /gpfs/alpine/world-shared/csc340/cokurt/ascent_genten/ascent/uberenv_libs/spack/opt/spack/linux-rhel8-power9le/gcc-9.1.0/kokkos-3.4.00-b3gns6simasdq7qtmp5fnnv6le7dzwpn/lib64/libkokkoscore.a
+```
