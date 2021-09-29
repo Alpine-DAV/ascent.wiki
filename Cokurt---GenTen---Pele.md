@@ -10,7 +10,7 @@ When the allocation is granted, you will have 120 minute to complete the build, 
 ml cuda/11.0.2 
 ml gcc/9.1.0
 ml cmake/3.20.2
-git clone --recursive https://github.com/Alpine-DAV/ascent.git
+git clone -b genten --recursive https://github.com/Alpine-DAV/ascent.git
 cd ascent
 git checkout genten
 python3 scripts/uberenv/uberenv.py --spack-config-dir=./scripts/uberenv_configs/spack_configs/configs/olcf/summit --spec="+genten ^conduit@develop ^vtk-h@develop"
