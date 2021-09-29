@@ -12,7 +12,6 @@ ml gcc/9.1.0
 ml cmake/3.20.2
 git clone -b genten --recursive https://github.com/Alpine-DAV/ascent.git
 cd ascent
-git checkout genten
 python3 scripts/uberenv/uberenv.py --spack-config-dir=./scripts/uberenv_configs/spack_configs/configs/olcf/summit --spec="+genten ^conduit@develop ^vtk-h@develop"
 mkdir build
 mkdir install
