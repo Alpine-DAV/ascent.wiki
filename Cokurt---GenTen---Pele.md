@@ -67,7 +67,10 @@ libgenten_mathlibs_c.a
 libkokkoscontainers.a 
 libkokkoscore.a
 ```
-
+Also replace the `ASCENT_CUDA_LIBS` with this:
+```
+ASCENT_CUDA_LIBS = /usr/lib64/libcuda.so /sw/summit/cuda/11.0.3/lib64/libcublas.so /sw/summit/cuda/11.0.3/lib64/libcusolver.so /sw/summit/cuda/11.0.2/lib64/libcudadevrt.a /sw/summit/cuda/11.0.2/lib64/libcudart_static.a -ldl -lrt  -lpthread
+```
 Your paths will be different, but if you followed the instructions above, then they will be located inside the `uberenv_libs` directory in a path similar to `uberenv_libs/spack/opt/spack/linux-rhel8-power9le/gcc-9.1.0/`
 
 IMPORTANT NOTE: each time you `make install` ascent this config file will be overwritten as part of the installation process, but its contents will not change unless you rebuilt the dependencies. Once you make the changes to the file, keep a copy around so you don't have to grep for the libs again.
