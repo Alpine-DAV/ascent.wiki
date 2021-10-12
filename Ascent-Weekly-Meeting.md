@@ -1,5 +1,3 @@
-## Coming to a Zoom or WebEx near you in October 2021
-
 Purpose: A technical meeting to coordinate on going Ascent efforts in support of ECP stakeholders.
 
 Groups Invited:
