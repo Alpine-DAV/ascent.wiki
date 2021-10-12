@@ -22,12 +22,7 @@ Meeting Time: Wednesdays 12pm - 1pm pacific
 
 Meetings:
 
-[[Telcons]]
-
-### 2021/10/13 Meeting
-
-Pending Issues:
-* WarpX Cuda Vol Rendering Crash: https://github.com/Alpine-DAV/ascent/issues/825
+[[Telecon:2021-10-13]]
 
 
 
