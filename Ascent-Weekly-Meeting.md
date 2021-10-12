@@ -13,11 +13,22 @@ Invite List:
 * Eric Brugger
 * Hank Childs
 * Berk Geveci
+* Ken Moreland
+* Vicente Bolea
+* Ayan Biswas
+* Yuya Kawakami
+* Marco Arienti
+* Nicole Marsaglia
 
-(more to come ...)
+Meeting Time: Wednesdays 12pm - 1pm pacific
 
-Potential First Meeting: 
-Wed Oct 13th at 12pm - 1pm pacific
+
+### 2021/10/13 Meeting
+
+Pending Issues:
+* WarpX Cuda Vol Rendering Crash: https://github.com/Alpine-DAV/ascent/issues/825
+
+
 
 
 
