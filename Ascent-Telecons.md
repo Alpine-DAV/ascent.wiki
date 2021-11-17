@@ -22,9 +22,12 @@ Meeting Time: Wednesdays 12pm - 1pm pacific (ever other Wed starting 2021-11-03)
 
 Meetings:
 
+* [[Telecon:-2021-11-17]]
+* [[Telecon:-2021-11-03]]
 * [[Telecon:-2021-10-20]]
 * [[Telecon:-2021-10-13]]
-* [[Telecon:-2021-11-03]]
+
+
 
 
 
