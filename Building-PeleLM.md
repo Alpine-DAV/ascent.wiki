@@ -1,3 +1,9 @@
+Summit, cokurt branch build with ascent with genten support:
+
+```
+python3 scripts/uberenv/uberenv.py  --spec="%gcc+genten" --spack-config-dir=scripts/uberenv_configs/spack_configs/configs/olcf/summit_gcc_9.3.0/ 
+```
+
 ```
 ml gcc/6.4.0
 ml cmake/3.14.2
