@@ -1,4 +1,26 @@
 # Build instructions
+### perlmutter (2022/01)
+
+Genten support has now been merged into `ascent@develop`.
+
+Here is how to build ascent + genten only (vtk-m build will be ready soon, need a vtk-m build system a mod to support proper cuda arch for A100 GPUs)
+
+```
+git clone --recursive https://github.com/Alpine-DAV/ascent.git
+cd ascent
+./scripts/spack_install/nersc_perlmutter_gcc_10.3.0_cuda_11.4_genten_install.sh 
+
+# then to use, make sure you load
+ml PrgEnv-gnu
+ml cpe-cuda
+ml cudatoolkit
+```
+This will create a build under:
+```
+$PSCRATCH/ASCENT_INSTALL 
+```
+
+### summit (2021/9/28)
 Currently, we are building the GenTen libs and VTK-m, and building VTK-m cannot be build on the login node (you will run out of memory). Thus, you need to build the dependencies (via the python command below) using a batch job or interactive node. To get an interactive node use this command:
 
 ```
