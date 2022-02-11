@@ -3,7 +3,7 @@
 
 Genten support has now been merged into `ascent@develop`.
 
-Here is how to build ascent + genten only (vtk-m build will be ready soon, need a vtk-m build system a mod to support proper cuda arch for A100 GPUs)
+Here is how to build ascent + genten:
 
 ```
 git clone --recursive https://github.com/Alpine-DAV/ascent.git
