@@ -1,3 +1,32 @@
+# Public Installs
+
+### permutter (2022/3/18)
+
+Public install of ascent with genten support on perlmutter:
+
+`/global/cfs/cdirs/alpine/software/ascent/0.8.0_genten`
+
+this was built using:
+```
+module load PrgEnv-gnu
+cudatoolkit/11.4
+cpe-cuda/22.02
+```
+
+Example full compile and link of ascent_first_light_example (non cmake case):
+
+```
+# load proper modules
+. /global/cfs/cdirs/alpine/software/ascent/0.8.0_genten/ascent_permutter_setup_env_gcc_cuda.sh 
+
+# copy the basic example
+cp /global/cfs/cdirs/alpine/software/ascent/0.8.0_genten/ascent_permutter_setup_env_gcc_cuda.sh /global/cfs/cdirs/alpine/software/ascent/0.8.0_genten/perlmutter/cuda/gnu/ascent-install/examples/ascent/tutorial/ascent_intro/cpp/ascent_first_light_example.cpp  .
+# compile
+
+g++ -std=c++11 -I /global/cfs/cdirs/alpine/software/ascent/0.8.0_genten/perlmutter/cuda/gnu/spack/opt/spack/cray-sles15-zen3/gcc-10.3.0/conduit-0.8.2-22fkox3s7rcncoyyt4otbg6wwtulkv5a/include/conduit -I /global/cfs/cdirs/alpine/software/ascent/0.8.0_genten/perlmutter/cuda/gnu/spack/opt/spack/cray-sles15-zen3/gcc-10.3.0/conduit-0.8.2-22fkox3s7rcncoyyt4otbg6wwtulkv5a/include   -I/global/cfs/cdirs/alpine/software/ascent/0.8.0_genten/perlmutter/cuda/gnu/spack/opt/spack/cray-sles15-zen3/gcc-10.3.0/hdf5-1.8.22-tuxzhm5l4ex3ygllox4a43ijmp4aw2mc/include   -I /global/cfs/cdirs/alpine/software/ascent/0.8.0_genten/perlmutter/cuda/gnu/spack/opt/spack/cray-sles15-zen3/gcc-10.3.0/ascent-develop-7meohvriquuxivky3mo2aborxdh6k2fr/include/ascent ascent_first_light_example.cpp -Wl,-rpath,/global/cfs/cdirs/alpine/software/ascent/0.8.0_genten/perlmutter/cuda/gnu/spack/opt/spack/cray-sles15-zen3/gcc-10.3.0/ascent-develop-7meohvriquuxivky3mo2aborxdh6k2fr/lib -Wl,-rpath,/global/cfs/cdirs/alpine/software/ascent/0.8.0_genten/perlmutter/cuda/gnu/spack/opt/spack/cray-sles15-zen3/gcc-10.3.0/conduit-0.8.2-22fkox3s7rcncoyyt4otbg6wwtulkv5a/lib   -Wl,-rpath,/global/cfs/cdirs/alpine/software/ascent/0.8.0_genten/perlmutter/cuda/gnu/spack/opt/spack/cray-sles15-zen3/gcc-10.3.0/hdf5-1.8.22-tuxzhm5l4ex3ygllox4a43ijmp4aw2mc/lib    -Wl,-rpath,/global/cfs/cdirs/alpine/software/ascent/0.8.0_genten/perlmutter/cuda/gnu/spack/opt/spack/cray-sles15-zen3/gcc-10.3.0/metis-5.1.0-h33tywgfjm3nhitrv5c7wdadnhjsrvno/lib  -Wl,-rpath,/global/cfs/cdirs/alpine/software/ascent/0.8.0_genten/perlmutter/cuda/gnu/spack/opt/spack/cray-sles15-zen3/gcc-10.3.0/parmetis-4.0.3-ffjm7a4jry674zmxvl67eidlkxiiqggd/lib    -Wl,-rpath,/global/cfs/cdirs/alpine/software/ascent/0.8.0_genten/perlmutter/cuda/gnu/spack/opt/spack/cray-sles15-zen3/gcc-10.3.0/umpire-6.0.0-att6v7ljfdwhy7imyk7ek3nhoavx2afp/lib  -Wl,-rpath,/global/cfs/cdirs/alpine/software/ascent/0.8.0_genten/perlmutter/cuda/gnu/spack/opt/spack/cray-sles15-zen3/gcc-10.3.0/vtk-h-0.8.1-qbabdxuwnpifi5o5fahjzwktsn3b43lo/lib  -Wl,-rpath,/global/cfs/cdirs/alpine/software/ascent/0.8.0_genten/perlmutter/cuda/gnu/spack/opt/spack/cray-sles15-zen3/gcc-10.3.0/vtk-m-1.7.1-kduhciajruu3xghtazntkdb6rqzfoorr/lib       -Wl,-rpath,/global/cfs/cdirs/alpine/software/ascent/0.8.0_genten/perlmutter/cuda/gnu/spack/opt/spack/cray-sles15-zen3/gcc-10.3.0/genten-master-a5kz7hi3hzh3syhozkzcqabe7eaqrw5r/lib /global/cfs/cdirs/alpine/software/ascent/0.8.0_genten/perlmutter/cuda/gnu/spack/opt/spack/cray-sles15-zen3/gcc-10.3.0/ascent-develop-7meohvriquuxivky3mo2aborxdh6k2fr/lib/bcal_vtkm.o -L /global/cfs/cdirs/alpine/software/ascent/0.8.0_genten/perlmutter/cuda/gnu/spack/opt/spack/cray-sles15-zen3/gcc-10.3.0/ascent-develop-7meohvriquuxivky3mo2aborxdh6k2fr/lib -lascent -lascent_flow -lascent_lodepng -lrover  -L /global/cfs/cdirs/alpine/software/ascent/0.8.0_genten/perlmutter/cuda/gnu/spack/opt/spack/cray-sles15-zen3/gcc-10.3.0/vtk-h-0.8.1-qbabdxuwnpifi5o5fahjzwktsn3b43lo/lib -lvtkh_rendering -lvtkh_compositing -lvtkh_filters -lvtkh_core -lvtkh_utils -lvtkh_lodepng -L /global/cfs/cdirs/alpine/software/ascent/0.8.0_genten/perlmutter/cuda/gnu/spack/opt/spack/cray-sles15-zen3/gcc-10.3.0/vtk-m-1.7.1-kduhciajruu3xghtazntkdb6rqzfoorr/lib -lvtkm_rendering-1.7 -lvtkm_filter_contour-1.7 -lvtkm_filter_gradient-1.7 -lvtkm_filter_extra-1.7 -lvtkm_filter_common-1.7 -lvtkm_worklet-1.7 -lvtkm_source-1.7 -lvtkm_io-1.7 -lvtkm_lodepng-1.7 -lvtkm_cont-1.7 -lvtkmdiympi_nompi -L /global/cfs/cdirs/alpine/software/ascent/0.8.0_genten/perlmutter/cuda/gnu/spack/opt/spack/cray-sles15-zen3/gcc-10.3.0/conduit-0.8.2-22fkox3s7rcncoyyt4otbg6wwtulkv5a/lib -lconduit_blueprint -lconduit_relay -lconduit   -L /global/cfs/cdirs/alpine/software/ascent/0.8.0_genten/perlmutter/cuda/gnu/spack/opt/spack/cray-sles15-zen3/gcc-10.3.0/hdf5-1.8.22-tuxzhm5l4ex3ygllox4a43ijmp4aw2mc/lib -lhdf5 -lm -ldl /global/cfs/cdirs/alpine/software/ascent/0.8.0_genten/perlmutter/cuda/gnu/spack/opt/spack/cray-sles15-zen3/gcc-10.3.0/zlib-1.2.11-g733nra4ip5s6y7pt3lz4egiidasjthu/lib/libz.a  -ldl -lrt     -L /global/cfs/cdirs/alpine/software/ascent/0.8.0_genten/perlmutter/cuda/gnu/spack/opt/spack/cray-sles15-zen3/gcc-10.3.0/genten-master-a5kz7hi3hzh3syhozkzcqabe7eaqrw5r/lib64 -lgt_higher_moments -lgentenlib -lgenten_mathlibs_c -L /global/cfs/cdirs/alpine/software/ascent/0.8.0_genten/perlmutter/cuda/gnu/spack/opt/spack/cray-sles15-zen3/gcc-10.3.0/kokkos-3.4.00-k243ywep3feenciclbb4gtup3p6mpoia/lib64/ -lkokkoscore -lkokkoscontainers -L /opt/nvidia/hpc_sdk/Linux_x86_64/21.9/math_libs/11.4/lib64/ -lcusolver -lcublas  -L /global/cfs/cdirs/alpine/software/ascent/0.8.0_genten/perlmutter/cuda/gnu/spack/opt/spack/cray-sles15-zen3/gcc-10.3.0/umpire-6.0.0-att6v7ljfdwhy7imyk7ek3nhoavx2afp/lib -lumpire   /opt/nvidia/hpc_sdk/Linux_x86_64/21.9/cuda/11.4/lib64/libcudadevrt.a /opt/nvidia/hpc_sdk/Linux_x86_64/21.9/cuda/11.4/lib64/libcudart_static.a -ldl -lrt  -lblas -llapack -pthread -o ascent_first_light_example
+```
+
+
 # Build instructions
 ### perlmutter (2022/01)
 
