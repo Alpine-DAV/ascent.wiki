@@ -21,6 +21,7 @@ Invite List:
 Meeting Time: Wednesdays 12pm - 1pm pacific (ever other Wed starting 2021-11-03)
 
 Meetings:
+* [[Telecon:-2022-07-13]]
 * [[Telecon:-2022-06-15]]
 * [[Telecon:-2022-06-01]]
 * [[Telecon:-2022-05-18]]
