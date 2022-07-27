@@ -6,17 +6,7 @@ Groups Invited:
 * ALPINE Infrastructure team members
 * ALPINE Point of contacts for code integrations
 
-Invite List:
-* Cyrus Harrison
-* Eric Brugger
-* Hank Childs
-* Berk Geveci
-* Ken Moreland
-* Vicente Bolea
-* Ayan Biswas
-* Yuya Kawakami
-* Marco Arienti
-* Nicole Marsaglia
+If you would like to attend, contact Cyrus Harrison or Hank Childs for an invite.
 
 Meeting Time: Wednesdays 12pm - 1pm pacific (ever other Wed starting 2021-11-03)
 
