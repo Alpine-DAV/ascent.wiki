@@ -11,6 +11,7 @@ If you would like to attend, contact Cyrus Harrison or Hank Childs for an invite
 Meeting Time: Wednesdays 12pm - 1pm pacific (ever other Wed starting 2021-11-03)
 
 Meetings:
+* [[Telecon:-2022-10-12]]
 * [[Telecon:-2022-09-28]]
 * [[Telecon:-2022-08-10]]
 * [[Telecon:-2022-07-27]]
