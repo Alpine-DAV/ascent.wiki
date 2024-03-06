@@ -8,6 +8,7 @@
   * Wording: "Implement material interface reconstruction in VTK-m for Ascent"
 * User from National Center for High Technology was having issues using expressions
   * Added a new filter to create a derived field that is a power of the original field 
+  * Still may be having issues not getting the derived field results from the expression
   * Noticed interesting query workflow: Queries always happen first if unattached to a pipeline, if attached to pipeline the results go nowhere. 
   * Need to formalize Query vs. Expression use cases and workflow
 * Nicole: Working on a uniform grid resampling filter
