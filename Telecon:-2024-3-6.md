@@ -2,9 +2,10 @@
 
 #### Updates
 
-* SC23 Tutorial -- went well -- a handful of engaged folks. 
 * Nicole: Working on particle advection seed placement
 * Nicole: Working on a uniform grid resampling filter 
+* Nicole needs to start working on Material Interface Reconstruction in Ascent for CEA/NNSA due Q2Y24.
+  * Wording: "Implement material interface reconstruction in VTK-m for Ascent"
 * User from National Center for High Technology was having issues using expressions
   * Added a new filter to create a derived field that is a power of the original field 
   * Noticed interesting query workflow: Queries always happen first if unattached to a pipeline, if attached to pipeline the results go nowhere. 
@@ -17,12 +18,13 @@
 #### Discussion
 * When to meet? How often? 
 
-* Ping Abhishek about particle stuff he did and getting it into ascent
+* Old:
+  * Ping Abhishek about particle stuff he did and getting it into ascent
 
-* Meghanto's PR for sampling we need to get in. (Sampling is also in VTK-m, so we would need to migrate some changes there as well)
+  * Meghanto's PR for sampling we need to get in. (Sampling is also in VTK-m, so we would need to migrate some changes there as well)
 
-* UO still working on ARMWind use cases for KPP3+1
+  * UO still working on ARMWind use cases for KPP3+1
 
-* Meghanto's has Python extract to create GLFTs (only works for iso surfaces)
+  * Meghanto's has Python extract to create GLFTs (only works for iso surfaces)
 
-* Possible future: Manish to get shadow volume rendering into ascent
+  * Possible future: Manish to get shadow volume rendering into ascent
