@@ -51,3 +51,11 @@ We support options for Caliper config, services, and output_file:
 
 https://github.com/Alpine-DAV/ascent/blob/207d6fb7cc57352640abff9f0aee77b70842821b/src/libs/ascent/utils/ascent_annotations.cpp#L76
 
+
+### Caliper Visualization 
+
+```
+import hatchet as ht
+gf = ht.GraphFrame.from_caliperreader("output.cali")
+print(gf.tree())
+```
