@@ -24,9 +24,26 @@ https://software.llnl.gov/Caliper/GPUProfiling.html
 
 (TODO: list most useful config/services)
 
-(TODO: CUDA and ROCm Build constraints)
+
+CMake options to CUDA GPU Support
+```
+-DWITH_CUPTI=ON -DWITH_NVTX=ON -DCUDA_TOOLKIT_ROOT_DIR={path} -DCUPTI_PREFIX={path}
+```
+
+
+CMake options to enable ROCm GPU Support:
+
+```
+-DWITH_ROCTRACER=ON -DWITH_ROCTX=ON -DROCM_PREFIX={path}
+```
+
 
 ### MPI Caliper Services
+
+CMake option to enable MPI Support:
+```
+-DWITH_MPI=ON
+```
 
 https://software.llnl.gov/Caliper/MPIProfiling.html
 
