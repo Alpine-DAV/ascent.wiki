@@ -66,3 +66,8 @@ python3 -m venv caliper_viz
 caliper_viz/bin/pip3 install llnl-hatchet llnl-thicket
 caliper_vis/bin/python3 -c "import hatchet as ht;gf = ht.GraphFrame.from_caliperreader('output.cali'); print(gf.tree());"
 ```
+
+Example to convert cali record file to json:
+```
+cali-query -q "select function,sum(sum#time.duration),inclusive_sum(sum#time.duration) group by function format json-split" output.cali > cali_output.json
+```
