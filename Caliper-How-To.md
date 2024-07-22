@@ -95,6 +95,6 @@ caliper_vis/bin/python3 -c "import hatchet as ht;gf = ht.GraphFrame.from_caliper
 
 Example to convert cali record file to json:
 ```
-# needs work, output isn't parsable by from_caliper
+# needs work, output isn't parsable by ht.GraphFrame.from_caliper
 cali-query --json output.cali -o cali_output.json
 ```
