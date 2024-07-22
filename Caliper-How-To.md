@@ -59,3 +59,10 @@ import hatchet as ht
 gf = ht.GraphFrame.from_caliperreader("output.cali")
 print(gf.tree())
 ```
+
+Simple Virtual Env Setup w/ Hatchet and Thicket Perf Tools
+```
+python3 -m venv caliper_viz
+caliper_viz/bin/pip3 install llnl-hatchet llnl-thicket
+caliper_vis/bin/python3 -c "import hatchet as ht;gf = ht.GraphFrame.from_caliperreader('output.cali'); print(gf.tree());"
+```
