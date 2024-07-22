@@ -1,6 +1,7 @@
 Scratch pad for Caliper + Thicket/Hatchet notes.
 
 ### General Caliper Services
+
 (list most useful config/services)
 
 ```
@@ -11,6 +12,7 @@ Scratch pad for Caliper + Thicket/Hatchet notes.
 ### GPU Services
 
 https://software.llnl.gov/Caliper/GPUProfiling.html
+
 (TODO: list most useful config/services)
 
 ### MPI Services
