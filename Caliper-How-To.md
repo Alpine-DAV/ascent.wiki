@@ -1,7 +1,6 @@
 Scratch pad for Caliper + Thicket/Hatchet notes.
 
-### 
-General Caliper Services
+### General Caliper Services
 (list most useful config/services)
 
 ```
@@ -9,14 +8,12 @@ General Caliper Services
 ```
 
 
-###
-GPU Services
+### GPU Services
 
 https://software.llnl.gov/Caliper/GPUProfiling.html
 (TODO: list most useful config/services)
 
-###
-MPI Services
+### MPI Services
 
 https://software.llnl.gov/Caliper/MPIProfiling.html
 
@@ -32,8 +29,7 @@ CALI_CONFIG=runtime-report,profile.mpi
 ```
 
 
-###
-Ascent Integration Tasks
+### Ascent Integration Tasks
 
 Allow `ascent_options.yaml` entries to control caliper services. 
 
