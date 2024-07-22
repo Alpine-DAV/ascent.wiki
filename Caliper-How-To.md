@@ -54,11 +54,20 @@ https://github.com/Alpine-DAV/ascent/blob/207d6fb7cc57352640abff9f0aee77b7084282
 
 ### Caliper Visualization 
 
+Print Call Tree from Cali Record File
 ```
 import hatchet as ht
 gf = ht.GraphFrame.from_caliperreader("output.cali")
 print(gf.tree())
 ```
+
+Print Call Tree from Cali JSON File
+```
+import hatchet as ht
+gf = ht.GraphFrame.from_caliper("cali_output.json")
+print(gf.tree())
+```
+
 
 Simple Virtual Env Setup w/ Hatchet and Thicket Perf Tools
 ```
@@ -69,5 +78,5 @@ caliper_vis/bin/python3 -c "import hatchet as ht;gf = ht.GraphFrame.from_caliper
 
 Example to convert cali record file to json:
 ```
-cali-query -q "select function,sum(sum#time.duration),inclusive_sum(sum#time.duration) group by function format json-split" output.cali > cali_output.json
+cali-query --json output.cali -o cali_output.json
 ```
