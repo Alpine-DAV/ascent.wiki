@@ -37,6 +37,14 @@ CMake options to enable ROCm GPU Support:
 -DWITH_ROCTRACER=ON -DWITH_ROCTX=ON -DROCM_PREFIX={path}
 ```
 
+What is the best strategy to instrument our data flow networks? 
+
+Things we want to understand:
+
+* Timings
+* Aggregate host to device and device to host transfers
+* Aggregate kernel launch overhead
+
 
 ### MPI Caliper Services
 
