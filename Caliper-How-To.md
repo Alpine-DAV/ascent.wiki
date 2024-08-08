@@ -107,8 +107,15 @@ Example to convert cali record file to json:
 cali-query --json output.cali -o cali_output.json
 ```
 
+#  Misc useful things 
+
 To create trace format that can be viz-ed in chrome:
 
 ```
 cali2traceevent trace.cali trace.json
 ```
+
+```
+env CALI_CONFIG=runtime-report,region.count,output=report.txt basic_example
+```
+
