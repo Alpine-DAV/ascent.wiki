@@ -123,5 +123,7 @@ env CALI_CONFIG=runtime-report,region.count,output=report.txt basic_example
 CALI_CONFIG=runtime-report,print.metadata,output=report.txt mpirun -n 8 lulesh2.0 -i 4
 ```
 
-Adiak add all entries (what is the api command?)
-
+```
+adiak_collect_all()//  -- capture all entries 
+```
+http://software.llnl.gov/Adiak/ApplicationAPI.html#_CPPv417adiak_collect_allv
