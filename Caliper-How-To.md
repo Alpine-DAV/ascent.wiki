@@ -127,3 +127,8 @@ CALI_CONFIG=runtime-report,print.metadata,output=report.txt mpirun -n 8 lulesh2.
 adiak_collect_all()//  -- capture all entries 
 ```
 http://software.llnl.gov/Adiak/ApplicationAPI.html#_CPPv417adiak_collect_allv
+
+#  Questions + Ideas:
+
+- What thicket / hatchet standard plotting methods should we use?
+- We should create a tutorial example that compares an OpenMP run to a GPU run + shows how to compare the trees
