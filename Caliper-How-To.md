@@ -106,3 +106,9 @@ Example to convert cali record file to json:
 # needs work, output isn't parsable by ht.GraphFrame.from_caliper
 cali-query --json output.cali -o cali_output.json
 ```
+
+To create trace format that can be viz-ed in chrome:
+
+```
+cali2traceevent trace.cali trace.json
+```
