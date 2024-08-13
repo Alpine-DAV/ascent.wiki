@@ -128,6 +128,10 @@ adiak_collect_all()//  -- capture all entries
 ```
 http://software.llnl.gov/Adiak/ApplicationAPI.html#_CPPv417adiak_collect_allv
 
+```
+cali-query –help=services # to list all available services
+```
+
 #  Questions + Ideas:
 
 - What thicket / hatchet standard plotting methods should we use?
