@@ -1,4 +1,4 @@
 - Self Describing Filter Params: Publish info on params and refactor verify
 - Performance Capture: Use of caliper and replay runs for scaling studies
-- Session Refactor: remove singletons related to Expressions and MPI [#1357](https://github.com/Alpine-DAV/ascent/issues/1357) [#1306](https://github.com/Alpine-DAV/ascent/issues/1306) [#1278](https://github.com/Alpine-DAV/ascent/issues/1278) [#1355](https://github.com/Alpine-DAV/ascent/issues/1355)
+- Session Refactor: remove singletons related to Expressions and MPI [#1357](https://github.com/Alpine-DAV/ascent/issues/1357) [#1306](https://github.com/Alpine-DAV/ascent/issues/1306) [#1278](https://github.com/Alpine-DAV/ascent/issues/1278) [#1355](https://github.com/Alpine-DAV/ascent/issues/1355) [#187](https://github.com/Alpine-DAV/ascent/issues/187)
 - Expressions Refactor: Generic support for transform filters as expressions, intersects aspects of self describing filter params project [#1356](https://github.com/Alpine-DAV/ascent/issues/1356)
