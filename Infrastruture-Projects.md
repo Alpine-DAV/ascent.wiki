@@ -1,0 +1,4 @@
+- Self Describing Filter Params: Publish info on params and refactor verify
+- Performance Capture: Use of caliper and replay runs for scaling studies
+- Session Refactor: remove singletons related to Expressions and MPI
+- Expressions Refactor: Generic support for transform filters as expressions, intersects aspects of self describing filter params project 
