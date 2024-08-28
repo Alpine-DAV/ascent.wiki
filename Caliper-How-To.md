@@ -37,6 +37,10 @@ CMake options to enable ROCm GPU Support:
 -DWITH_ROCTRACER=ON -DWITH_ROCTX=ON -DROCM_PREFIX={path}
 ```
 
+```
+CALI_CONFIG=runtime-report,profile.hip ./build-rzvernal/tests/asc^Ct/t_ascent_gpu_data_source
+```
+
 What is the best strategy to instrument our data flow networks? 
 
 Things we want to understand:
