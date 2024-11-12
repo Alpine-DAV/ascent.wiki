@@ -9,6 +9,7 @@ Groups Invited:
 If you would like to attend, contact Cyrus Harrison or Hank Childs for an invite.
 
 Meetings:
+* [[Telecon:-2024-11-12]]
 * [[Telecon:-2024-10-08]]
 * [[Telecon:-2024-09-10]]
 * [[Telecon:-2024-08-13]]
