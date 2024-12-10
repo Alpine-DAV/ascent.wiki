@@ -6,7 +6,7 @@ Groups Invited:
 * ALPINE Infrastructure team members
 * ALPINE Point of contacts for code integrations
 
-If you would like to attend, contact Cyrus Harrison or Hank Childs for an invite.
+If you would like to attend, contact Cyrus Harrison or Nicole Marsaglia for an invite.
 
 Meetings:
 * [[Telecon:-2024-12-10]]
