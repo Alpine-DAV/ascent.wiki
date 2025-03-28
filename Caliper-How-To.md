@@ -5,6 +5,7 @@ Scratch pad for Caliper + Thicket/Hatchet notes.
 Runtime Report
 ```
 CALI_CONFIG=runtime-report
+CALI_CONFIG=runtime-report,calc.inclusive
 ```
 
 Event Tracing
