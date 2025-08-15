@@ -6,6 +6,8 @@ Runtime Report
 ```
 CALI_CONFIG=runtime-report
 CALI_CONFIG=runtime-report,calc.inclusive
+# this will print longer section names
+CONFIG=runtime-report,calc.inclusive,max_column_width=300 
 ```
 
 Event Tracing
