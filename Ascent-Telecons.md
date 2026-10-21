@@ -9,6 +9,7 @@ Groups Invited:
 If you would like to attend, contact Cyrus Harrison or Nicole Marsaglia for an invite.
 
 Meetings:
+* [[Telecon:-2026-10-21]]
 * [[Telecon:-2026-09-21]]
 * [[Telecon:-2026-08-17]]
 * [[Telecon:-2026-07-20]]
